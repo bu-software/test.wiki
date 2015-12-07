@@ -1,2 +1,2 @@
 * [home](https://github.com/bu-software/test/wiki/Home)
-* [page 1](https://github.com/bu-software/test/wiki/Page1)
+    * [page 2](https://github.com/bu-software/test/wiki/page-2)
